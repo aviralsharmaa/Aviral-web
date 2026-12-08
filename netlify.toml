@@ -9,3 +9,16 @@
 # (/blog/[slug]) and next/image on Netlify.
 [[plugins]]
   package = "@netlify/plugin-nextjs"
+
+# Old domain → new primary domain (path kept, permanent).
+[[redirects]]
+  from = "https://aviral.info/*"
+  to = "https://aviralsharma.work/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.aviral.info/*"
+  to = "https://aviralsharma.work/:splat"
+  status = 301
+  force = true
