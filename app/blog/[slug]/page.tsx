@@ -124,6 +124,14 @@ export function generateMetadata({
   return {
     title: `${post.title} — Aviral Sharma`,
     description: post.summary,
+    alternates: { canonical: `/blog/${params.slug}` },
+    openGraph: {
+      type: "article",
+      url: `/blog/${params.slug}`,
+      siteName: "Aviral Sharma",
+      title: post.title,
+      description: post.summary,
+    },
   };
 }
 

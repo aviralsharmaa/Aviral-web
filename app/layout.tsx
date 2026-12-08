@@ -22,10 +22,22 @@ const serif = Instrument_Serif({
   display: "swap",
 });
 
+const title = "Aviral Sharma — Full-Stack Applied AI Engineer";
+const description =
+  "Aviral Sharma is a Full-Stack Applied AI Engineer building autonomous AI systems, computer vision models, and production-grade MLOps pipelines.";
+
 export const metadata: Metadata = {
-  title: "Aviral Sharma — Full-Stack Applied AI Engineer",
-  description:
-    "Aviral Sharma is a Full-Stack Applied AI Engineer building autonomous AI systems, computer vision models, and production-grade MLOps pipelines.",
+  metadataBase: new URL("https://aviralsharma.work"),
+  title,
+  description,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Aviral Sharma",
+    title,
+    description,
+  },
   icons: {
     icon: [
       { url: "/favicon.svg?v=3", type: "image/svg+xml" },
